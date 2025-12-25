@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZalaZONE - Automotive Proving Ground</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo-link">
+                <img src="zz.png" alt="ZalaZONE Logo" class="logo-img">
+            </a>
+            
+            <div class="nav-right">
+                <nav class="nav-links" id="navLinks">
+                    <ul>
+                        <li><a href="#home" class="active" data-lang-key="nav_home">Kezdőlap</a></li>
+                        <li><a href="#tracks" data-lang-key="nav_tracks">Tesztpályák</a></li>
+                        <li><a href="#services" data-lang-key="nav_services">Szolgáltatások</a></li>
+                        <li><a href="#news" data-lang-key="nav_news">Hírek</a></li> <li><a href="#about" data-lang-key="nav_about">Rólunk</a></li>
+                        <li class="btn-container">
+                            <a href="#contact" class="btn-primary nav-btn" data-lang-key="nav_contact">Kapcsolat</a>
+                        </li>
+                        
+                        <li class="mobile-lang">
+                            <button onclick="changeLanguage('hu')">HU</button>
+                            <button onclick="changeLanguage('en')">EN</button>
+                            <button onclick="changeLanguage('de')">DE</button>
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="lang-wrapper">
+                    <div class="lang-selector desktop-lang">
+                        <span class="current-lang"><span id="currentLangText">HU</span> <i class="fas fa-chevron-down"></i></span>
+                        <div class="lang-dropdown">
+                            <button onclick="changeLanguage('hu')">HU</button>
+                            <button onclick="changeLanguage('en')">EN</button>
+                            <button onclick="changeLanguage('de')">DE</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-bg-overlay"></div>
+        <img src="hero-bg.jpg" alt="ZalaZONE Tesztpálya" class="hero-bg-img">
+        
+        <div class="container hero-content">
+            <h1 class="animate-text" data-lang-key="hero_title">ZalaZone <br> <span class="highlight">Ahol az
+Innováció
+Vezet</span></h1>
+            <p class="animate-text delay-1" data-lang-key="hero_desc">ZalaZONE, ahol az innováció és technológia találkozik Zalaegerszeg szívében! Fedezd fel velünk az egyedülálló járműipari tesztpályát, és az azt körülvevő csúcstechnológiás környezetet. Egy igazi ökoszisztémát alkotva, egyetemekkel, kutatóintézetekkel összefogva, a ZalaZONE a jövő autóipari, energetikai, agrár és védelmi innovációinak központja. Lépj be velünk a holnap technológiájának világába!</p>
+            <div class="hero-buttons animate-text delay-2">
+                <a href="#tracks" class="btn-primary" data-lang-key="btn_explore">Pályák felfedezése</a>
+                <a href="#contact" class="btn-outline" data-lang-key="btn_book">Időpontfoglalás</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="tracks" class="features section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-lang-key="section_modules_title">Innovatív Modulok</h2>
+                <p data-lang-key="section_modules_desc">Tesztelje járműveit a legmodernebb körülmények között.</p>
+            </div>
+
+            <div class="grid-container">
+                <div class="card">
+                    <div class="card-image">
+                        <img src="smart-city.jpeg" alt="Smart City Zone">
+                        <div class="card-icon"><i class="fas fa-city"></i></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 data-lang-key="card_smart_title">Smart City Zóna</h3>
+                        <p data-lang-key="card_smart_desc">Valós városi környezet szimulációja 5G hálózattal.</p>
+                        <a href="#" class="read-more"><span data-lang-key="btn_details">Részletek</span> <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image">
+                        <img src="dynamic-platform.jpeg" alt="Dinamikai Felület">
+                        <div class="card-icon"><i class="fas fa-tachometer-alt"></i></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 data-lang-key="card_dynamic_title">Dinamikai Felület</h3>
+                        <p data-lang-key="card_dynamic_desc">300 méter átmérőjű aszfaltfelület extrém manőverekre.</p>
+                        <a href="#" class="read-more"><span data-lang-key="btn_details">Részletek</span> <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image">
+                        <img src="high-speed.jpeg" alt="Nagysebességű pálya">
+                        <div class="card-icon"><i class="fas fa-road"></i></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 data-lang-key="card_handling_title">Handling Pálya</h3>
+                        <p data-lang-key="card_handling_desc">Változatos kanyarkombinációk futómű hangolásához.</p>
+                        <a href="#" class="read-more"><span data-lang-key="btn_details">Részletek</span> <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="news" class="news-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-lang-key="news_title">Hírek & Újdonságok</h2>
+                <p data-lang-key="news_subtitle">A legfrissebb események a ZalaZONE életéből.</p>
+            </div>
+
+            <div class="news-grid">
+                <div class="news-card">
+                    <img src="news1.png" alt="News 1">
+                    <div class="news-overlay">
+                        <span class="news-date">2024. Május 20.</span>
+                        <h3 data-lang-key="news1_title">Új 5G hálózati tesztek</h3>
+                        <p data-lang-key="news1_desc">Sikeresen lezajlottak a legújabb V2X kommunikációs tesztek a Smart City zónában.</p>
+                        <a href="#" class="news-link"><span data-lang-key="btn_more">Bővebben</span> <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <img src="news2.png" alt="News 2">
+                    <div class="news-overlay">
+                        <span class="news-date">2024. Május 15.</span>
+                        <h3 data-lang-key="news2_title">Formula Student Látogatás</h3>
+                        <p data-lang-key="news2_desc">Egyetemi csapatok tesztelték versenyautóikat a dinamikai felületen.</p>
+                        <a href="#" class="news-link"><span data-lang-key="btn_more">Bővebben</span> <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <img src="news3.jpg" alt="News 3">
+                    <div class="news-overlay">
+                        <span class="news-date">2024. Május 10.</span>
+                        <h3 data-lang-key="news3_title">Konferencia Központ</h3>
+                        <p data-lang-key="news3_desc">Nemzetközi járműipari konferenciának adott otthont a ZalaZONE.</p>
+                        <a href="#" class="news-link"><span data-lang-key="btn_more">Bővebben</span> <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <img src="news4.jpg" alt="News 4">
+                    <div class="news-overlay">
+                        <span class="news-date">2024. Április 28.</span>
+                        <h3 data-lang-key="news4_title">Önvezető Kamionok</h3>
+                        <p data-lang-key="news4_desc">Logisztikai innovációk tesztelése valós körülmények között.</p>
+                        <a href="#" class="news-link"><span data-lang-key="btn_more">Bővebben</span> <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="news-card">
+                    <img src="news5.jpg" alt="News 5">
+                    <div class="news-overlay">
+                        <span class="news-date">2024. Április 12.</span>
+                        <h3 data-lang-key="news5_title">Partneri Találkozó</h3>
+                        <p data-lang-key="news5_desc">Új stratégiai megállapodások születtek a régió fejlesztéséért.</p>
+                        <a href="#" class="news-link"><span data-lang-key="btn_more">Bővebben</span> <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="news-footer">
+                <a href="news.html" class="btn-outline" data-lang-key="btn_all_news">Összes hír</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="container stat-grid">
+            <div class="stat-item">
+                <span class="number">265+</span>
+                <span class="label" data-lang-key="stat_hectare">Hektár Terület</span>
+            </div>
+            <div class="stat-item">
+                <span class="number">10+</span>
+                <span class="label" data-lang-key="stat_modules">Pályamodul</span>
+            </div>
+            <div class="stat-item">
+                <span class="number">5G</span>
+                <span class="label" data-lang-key="stat_coverage">Lefedettség</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2024 ZalaZONE. <span data-lang-key="footer_rights">Minden jog fenntartva.</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
